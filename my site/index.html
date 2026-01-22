@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>ثانوية الأميرة لالة خديجة</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <div class="overlay">
+      <h1>ثانوية الأميرة لالة خديجة</h1>
+      <p>بوابتكم الرقمية للتواصل والطلبات</p>
+      <button id="menuBtn" class="menu-btn">☰ القائمة</button>
+    </div>
+  </div>
+</header>
+
+<aside class="sidebar" id="sidebar">
+  <h2>📂 استعمال الزمن</h2>
+
+  <!-- الجذع المشترك -->
+  <div class="section-box" style="background:#e3f2fd;">
+    <h3>📘 الجذع المشترك</h3>
+    <div class="subject-box" style="background:#bbdefb;">
+      <a href="جدع مشترك علوم تجريبية.pdf" target="_blank">علوم تجريبية</a>
+    </div>
+    <div class="subject-box" style="background:#90caf9;">
+      <a href="جدع مشترك آداب.pdf" target="_blank">آداب</a>
+    </div>
+  </div>
+
+  <!-- الأولى باك -->
+  <div class="section-box" style="background:#fce4ec;">
+    <h3>📗 الأولى باك</h3>
+    <div class="subject-box" style="background:#f8bbd0;">
+      <a href="اولى باك علوم.pdf" target="_blank">علوم تجريبية</a>
+    </div>
+    <div class="subject-box" style="background:#f48fb1;">
+      <a href="اولى باك آداب.pdf" target="_blank">آداب</a>
+    </div>
+  </div>
+
+  <!-- الثانية باك -->
+  <div class="section-box" style="background:#e8f5e9;">
+    <h3>📙 الثانية باك</h3>
+    <div class="subject-box" style="background:#c8e6c9;">
+      <a href="ثانية باك علوم فيزيائية.pdf" target="_blank">علوم فيزيائية</a>
+    </div>
+    <div class="subject-box" style="background:#a5d6a7;">
+      <a href="ثانية باك علوم انسانية.pdf" target="_blank">علوم إنسانية</a>
+    </div>
+    <div class="subject-box" style="background:#81c784;">
+      <a href="ثانية باك اداب.pdf" target="_blank">آداب</a>
+    </div>
+  </div>
+
+</aside>
+
+<main>
+  <section>
+    <h2>👩‍🎓 تسجيل بيانات الطالب</h2>
+    <form id="studentForm">
+      <input type="text" placeholder="الاسم الكامل" required>
+      <input type="text" placeholder="النسب" required>
+      <input type="number" placeholder="الرقم الترتيبي" required>
+      <input type="text" placeholder="رقم القسم" required>
+      <button type="submit">تأكيد</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>📚 الطلبات</h2>
+    <select id="requestSelect">
+      <option>طلب شهادة مدرسية</option>
+      <option>طلب بيان النقط</option>
+    </select>
+    <button id="requestBtn">إرسال الطلب</button>
+  </section>
+
+  <section>
+    <h2>📝 تبرير الغياب</h2>
+    <textarea id="absenceText" placeholder="اكتب مبرر الغياب هنا..." rows="4"></textarea>
+    <button id="absenceBtn">إرسال المبرر</button>
+  </section>
+
+  <section>
+    <h2>⚠️ الشكاوى</h2>
+    <textarea id="complaintText" placeholder="اكتب شكواك هنا..." rows="5"></textarea>
+    <button id="complaintBtn">إرسال الشكوى</button>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 ثانوية الأميرة لالة خديجة - جميع الحقوق محفوظة</p>
+  <p>تطوير إلياس كرينة بدعم من الأستاذ الفاضل محمد الزين</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
